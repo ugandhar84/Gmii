@@ -1,0 +1,6 @@
+{
+  "name": "React Native Expo 54 & Supabase App",
+  "description": "Interactive Expo SDK 54 React Native mobile application with Supabase authentication, database CRUD, storage, and native module showcases.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
